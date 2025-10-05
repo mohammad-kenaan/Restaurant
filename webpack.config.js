@@ -25,7 +25,7 @@ module.exports = {
     rules: [
       { test: /\.css$/i, use: ["style-loader", "css-loader"] },
       { test: /\.html$/i, loader: "html-loader" },
-      { test: /\.(png|jpg)$/i, type: "asset/resource" },
+      { test: /\.(webp|png|jpg)$/i, type: "asset/resource" },
       { test: /\.(woff|woff2)$/i, type: "asset/resource" }
     ]
   },
