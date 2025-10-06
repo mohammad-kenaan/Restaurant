@@ -11,6 +11,8 @@ const starterImgPaths = [
   "st-barbee-3-h300.jpg", "st-aceron-4-h300.jpg"
 ];
 
+
+
 const mainImages = findImgPath(mainImgPaths);
 const soupsImages = findImgPath(soupImgPaths);
 const starterImages = findImgPath(starterImgPaths);
@@ -45,6 +47,7 @@ const soupsList = [];
 const starterList = [];
 
 
+
 class Food {
   constructor(title, imagePath) {
     this.title = title;
@@ -57,11 +60,13 @@ function findImgPath(arrOfSec) {
   return arrOfSec.map(name => require(`./asset/pic/${name}`));
 }
 
-
 export function createItem(ele, obj, i) {
+  console.log(ele);
+  console.log(obj);
+  console.log(i);
   let item = document.createElement("div");
   item.classList.add(`item`, `item${i}`);
-  ele.appendChild(item)
+  ele.appendChild(item);
 
   let img = document.createElement("img");
   img.classList.add(`item-img`);
@@ -86,7 +91,7 @@ export function createNewSection(secTitle) {
   newSectionTitle.textContent = secTitle;
   newSection.classList.add(secTitle.toLowerCase(), `list`)
   newSection.appendChild(newSectionTitle);
-  container.appendChild(newSection);
+  content.appendChild(newSection);
 }
 
 function createFoodObj(titleArr, PathImgArr, keepArr) {
@@ -101,33 +106,33 @@ export function fillSecWithItems(section, list) {
     createItem(section, list[i], i)
   }
 }
-// temporary
-const body = document.querySelector("body");
-const container = document.createElement("div");
-container.classList.add(`container`);
-body.appendChild(container);
 
-createNewSection("Starter");
-createNewSection("Main");
-createNewSection("Soups");
-
-
-const starterEle = document.querySelector(".starter");
-const mainEle = document.querySelector(".main");
-const soupsEle = document.querySelector(".soups");
 // const saladEle = document.querySelector(".salad");
 // const dessertsEle = document.querySelector(".desserts");
 // const beveragesEle = document.querySelector(".beverages");
 
+
 //---------------Create objects----------------------------
+const picture = document.querySelector("picture");
+
 createFoodObj(mainTitels, mainImages, mainList);
 createFoodObj(soupsTitels, soupsImages, soupsList);
 createFoodObj(starterTitle, starterImages, starterList);
 
-fillSecWithItems(mainEle, mainList);
-fillSecWithItems(soupsEle, soupsList);
-fillSecWithItems(starterEle, starterList);
+export let mostPopularFoodList = [mainList[1], soupsList[4], starterList[3]]
 
-export let mostPopularFoodList = [mainList[1], soupsList[4],starterList[3]]
 
+export function menuContent() {
+  createNewSection("Starter");
+  createNewSection("Main");
+  createNewSection("Soups");
+  const starterEle = document.querySelector(".starter");
+  const mainEle = document.querySelector(".main");
+  const soupsEle = document.querySelector(".soups");
+  fillSecWithItems(mainEle, mainList);
+  fillSecWithItems(soupsEle, soupsList);
+  fillSecWithItems(starterEle, starterList);
+
+}
+console.log("Menu 4");
 

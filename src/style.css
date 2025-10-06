@@ -6,6 +6,11 @@ body {
   max-width: 1280px;
   padding: 1rem;
   margin: 0 auto;
+  background-color: black;
+}
+
+body .content {
+  margin: 1rem;
 }
 
 header nav {
@@ -15,16 +20,24 @@ header nav {
 }
 
 header nav button {
+  width: 180px;
+  translate: 0 20px;
   background-color: #D69822;
   font-size: 1.2rem;
   padding: 0.5em 2em;
   margin-bottom: 1rem;
   border-radius: 15px;
   font-weight: 600;
+  z-index: 1;
   /* translate: 0 40px; */
 }
 
-.container .list{
+.content .hero-container picture {
+  
+  img{ translate: 0 -40px; }
+}
+
+.content .list{
   display: flex;
   justify-content: space-evenly;
   margin-top: 30px;
@@ -41,8 +54,8 @@ header nav button {
   
 }
 
-.container .list .item {
-  width: 180px;
+.content .list .item {
+  width: 230px;
   max-width: 300px;
   
   background-color: #452f06;
@@ -50,14 +63,14 @@ header nav button {
   margin-bottom: 35px;
 }
 
-.container .list .item .item-img {
+.content .list .item .item-img {
   border-start-end-radius: 35px;
   margin-bottom: 20px;
   width: 100%;
   height: 300px;
 }
 
-.container .list .item .title {
+.content .list .item .title {
   font-weight: 600;
   font-size: 1.4rem;
   padding: 0.5em;
@@ -65,7 +78,7 @@ header nav button {
   color: rgb(243, 247, 249);
 }
 
-.container .list .item .price {
+.content .list .item .price {
   font-weight: 700;
   font-size: 2rem;
   margin-bottom: 30px;
@@ -98,9 +111,43 @@ header nav button {
 
 .details {
   justify-content: center;
-  background-color: #452f06;
   border-radius: 100px;
   color: white;
   text-align: center;
   padding: 50px;
+}
+
+.reviews.list {
+  display: flex;
+  justify-content: start;
+  gap: 50px;
+  padding: 50px;
+}
+
+.reviews .card {
+  color: white;
+  margin: 0 auto;
+  max-width: 500px;
+  display: flex;
+  gap: 50px;
+  font-size: 1.2rem;
+
+  img {
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+  }
+
+}
+
+.detail-title {
+  font-size: 2.8rem;
+  color: #D69822;
+}
+
+.offer .offerText {
+  font-size: 2.4rem;
+  color: white;
+  font-weight: 600;
+  margin-bottom: 30px;
 }
