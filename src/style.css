@@ -3,7 +3,7 @@
 }
 
 body {
-  max-width: 1024px;
+  max-width: 1280px;
   padding: 1rem;
   margin: 0 auto;
 }
@@ -73,3 +73,34 @@ header nav button {
   color: rgb(126, 228, 100);
 }
 
+.message, .details {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  gap: 30px;
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 25px;
+}
+
+.message textarea {
+  background-color: rgb(227, 226, 226);
+  color: black;
+
+  padding: 10px;
+}
+
+.message button {
+  background-color: #D69822;
+  color: white;
+  padding: 10px;
+}
+
+.details {
+  justify-content: center;
+  background-color: #452f06;
+  border-radius: 100px;
+  color: white;
+  text-align: center;
+  padding: 50px;
+}

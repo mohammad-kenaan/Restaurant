@@ -1,18 +1,5 @@
 import heroImgSrc from "./asset/pic/1.jpg";
-const starterImgPaths = [
-   "lim-2-h300.jpg",
-   "burger-3-h300.jpg", "krajan-4-h300.jpg", 
-   "krajan-5-h300.jpg", "demirkan-6-h300.jpg"];
-const starterImages = starterImgPaths.map(name => require(`./asset/pic/${name}`));
-const starterTitels = [
-  "Delicious Cheeseburger with French Fries",
-  "Close-Up Shot of a Beef Burger on a Plate",
-  "Shot of Burger on Gray With Green Lettuce Plate",
-  "Big Tasty Hamburger With Sesame Plate",
-  "Close-up of Tasty Hamburger  With Tomato",
-  "Delicious Cheeseburger with French Fries"
-]
-const starterList = [];
+import {createNewSection, fillSecWithItems, mostPopularFoodList} from "./menu.js";
 
 const body = document.querySelector("body");
 const header = document.querySelector("header");
@@ -27,11 +14,9 @@ const container = document.createElement("div");
 container.classList.add(`container`);
 body.appendChild(container);
 
-const starterEle = document.createElement("fieldset");
-const starterEleTitle = document.createElement("legend");
-starterEleTitle.textContent = "Most Popular";
 
-starterEle.classList.add(`list`);
-starterEle.appendChild(starterEleTitle);
-container.appendChild(starterEle);
+createNewSection("Most-Popular");
+const mostPopular = document.querySelector(".most-popular");
+fillSecWithItems(mostPopular, mostPopularFoodList);
+
 

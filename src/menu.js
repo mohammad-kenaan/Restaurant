@@ -58,7 +58,7 @@ function findImgPath(arrOfSec) {
 }
 
 
-function createItem(ele, obj, i) {
+export function createItem(ele, obj, i) {
   let item = document.createElement("div");
   item.classList.add(`item`, `item${i}`);
   ele.appendChild(item)
@@ -80,7 +80,7 @@ function createItem(ele, obj, i) {
 }
 
 
-function createNewSection(secTitle) {
+export function createNewSection(secTitle) {
   const newSection = document.createElement("fieldset");
   const newSectionTitle = document.createElement("legend");
   newSectionTitle.textContent = secTitle;
@@ -96,7 +96,7 @@ function createFoodObj(titleArr, PathImgArr, keepArr) {
   }
 }
 
-function fillSecWithItems(section, list) {
+export function fillSecWithItems(section, list) {
   for (let i = 0; i < list.length; i++) {
     createItem(section, list[i], i)
   }
@@ -110,9 +110,7 @@ body.appendChild(container);
 createNewSection("Starter");
 createNewSection("Main");
 createNewSection("Soups");
-createNewSection("Salad");
-createNewSection("Desserts");
-createNewSection("Beverages");
+
 
 const starterEle = document.querySelector(".starter");
 const mainEle = document.querySelector(".main");
@@ -129,5 +127,7 @@ createFoodObj(starterTitle, starterImages, starterList);
 fillSecWithItems(mainEle, mainList);
 fillSecWithItems(soupsEle, soupsList);
 fillSecWithItems(starterEle, starterList);
+
+export let mostPopularFoodList = [mainList[1], soupsList[4],starterList[3]]
 
 
