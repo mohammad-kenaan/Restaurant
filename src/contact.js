@@ -44,9 +44,6 @@ export function contactContent() {
   createUserReview();
 }
 
-
-
-
 //------------------------------------
 
 class Review {

@@ -1,58 +1,56 @@
-<!-- # Restaurant
+# Restaurant
  In this project, I am focusing on Webpack, a powerful module bundler for JavaScript applications. The goal is to learn how to configure and optimize Webpack for managing assets, transforming code, and improving performance in modern web development.
 
+## Project Overview
+
+- Built a small web application with multiple JS modules.
+- Learned how to import/export modules correctly.
+- Bundled the project using **Webpack** into a `dist` folder.
+- Deployed the project on **GitHub Pages**.
+
+## Features
+
+- Modular JavaScript structure.
+- Use of ES Modules (`import` / `export`).
+- Bundled assets including images.
+- Simple responsive layout.
+
+## Deployment
+
+The project is deployed on **GitHub Pages**:
 
 
-id: 1
-Jonathan Borba
-Burger and French Fries Served in a Restaurant
-https://www.pexels.com/photo/burger-and-french-fries-served-in-a-restaurant-19247568/
------------------------------------------------------------------------------------
-id: 2
-AMANDA LIM
-Close-Up Shot of a Beef Burger on a Plate
-https://www.pexels.com/photo/close-up-shot-of-a-beef-burger-on-a-plate-9673519/
 
------------------------------------------------------------------------------------
-id: 3
-The Good Burger
-Shot of Burger on Gray Background
-https://www.pexels.com/photo/shot-of-burger-on-gray-background-12325123/
------------------------------------------------------------------------------------
+## Image credits
 
-id: 4
-Eduardo Krajan
-Big Tasty Hamburger on Board
-https://www.pexels.com/photo/big-tasty-hamburger-on-board-15476361/
------------------------------------------------------------------------------------
-id: 5
-Eduardo Krajan
-Close-up of Tasty Hamburger on Board
-https://www.pexels.com/photo/close-up-of-tasty-hamburger-on-board-15476359/
------------------------------------------------------------------------------------
-id: 6
-Busenur Demirkan
-Delicious Cheeseburger with French Fries
-https://www.pexels.com/photo/delicious-cheeseburger-with-french-fries-33253840/
------------------------------------------------------------------------------------
-Soups
-id: appas-0-h300.
-Yassir Abbas
-A Meal on a Black Background
-https://www.pexels.com/photo/a-meal-on-a-black-background-12089283/
+Borba image: by **Jonathan Borba** on [pexels][1]
+Shot of a Beef image: by **AMANDA LIM** on [pexels][2]
+ray Background: by **The Good Burger** on [pexels][3]
+Big Tasty Hamburger: by **Eduardo Krajan** on [pexels][4]
+Close-up : by **Eduardo Krajan** on [pexels][5]
+Busenur Demirkan: by **Busenur Demirkan** on [pexels][6]
+A Meal on a Black: by **Yassir Abbas** on [pexels][7]
+Fish Soup in Bow: by **Yassir Abbas** on [pexels][8]
+A Meal on a Black: by **Yassir Abbas** on [pexels][9]
+A Meal on a Black: by **Yassir Abbas** on [pexels][10]
+ Indian Mutton: by **Kunal Lakhotia** on [pexels][11]
+Spicy Chicken Curry: by **Kunal Lakhotia** on [pexels][11]
 
------------------------------------------------------------------------------------
-id: appas-1-h300.jpg
-Yassir Abbas
-Fish Soup in Bow
-https://www.pexels.com/photo/fish-soup-in-bowl-12089286/
------------------------------------------------------------------------------------
-id: appas-2-h300.jpg.jpg
-Kunal Lakhotia
-Delicious Indian Mutton Curry in Traditional Pan
-https://www.pexels.com/photo/delicious-indian-mutton-curry-in-traditional-pan-29684989/
+[1]: https://www.pexels.com/photo/burger-and-french-fries-served-in-a-restaurant-19247568/
+[2]:https://www.pexels.com/photo/close-up-shot-of-a-beef-burger-on-a-plate-9673519/
+[3]: https://www.pexels.com/photo/shot-of-burger-on-gray-background-12325123/
+[4]: https://www.pexels.com/photo/big-tasty-hamburger-on-board-15476361/
+[5]: https://www.pexels.com/photo/close-up-of-tasty-hamburger-on-board-15476359/
+[6]: https://www.pexels.com/photo/delicious-cheeseburger-with-french-fries-33253840/
+[7]: https://www.pexels.com/photo/a-meal-on-a-black-background-12089283/
+[8]: https://www.pexels.com/photo/shot-of-burger-on-gray-background-12325123/
+[9]:https://www.pexels.com/photo/fish-soup-in-bowl-12089286/
+[10]: https://www.pexels.com/photo/fish-soup-in-bowl-12089286/
+[11]: https://www.pexels.com/photo/delicious-indian-mutton-curry-in-traditional-pan-29684989/
+[12]: https://www.pexels.com/photo/spicy-chicken-curry-in-copper-pan-on-white-background-29684987/
 
------------------------------------------------------------------------------------
+<!-- 
+
 id: lakhotia-3-h300.jpg
 Kunal Lakhotia
 Spicy Chicken Curry in Copper Pan on White Background
